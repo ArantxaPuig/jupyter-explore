@@ -1,0 +1,81 @@
+/* ===== Estilo general de la página ===== */
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(120deg, #fff0f6, #f3e5f5); /* degradado rosa → morado suave */
+    margin: 40px;
+}
+
+/* ===== Título ===== */
+h1 {
+    text-align: center;
+    color: #9b2cbc;      /* morado fuerte */
+    font-weight: 900;     /* negrita extrema */
+    font-size: 2.2em;
+    margin-bottom: 40px;
+    text-shadow: 1px 1px 2px #ff66b2; /* sombra rosa */
+}
+
+/* ===== Tabla ===== */
+table {
+    border-collapse: collapse;
+    width: 90%;
+    margin: auto;
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    font-weight: bold;   /* negrita de toda la tabla */
+    text-align: center;  /* ¡Todo el texto centrado! */
+}
+
+/* ===== Encabezado de la tabla ===== */
+th {
+    background: linear-gradient(to right, #ff66b2, #9b2cbc); /* degradado rosa → morado */
+    color: white;
+    padding: 16px;
+    text-transform: uppercase;
+    font-size: 1em;
+    text-align: center;   /* aseguramos centrado */
+}
+
+/* ===== Celdas ===== */
+td {
+    padding: 14px;
+    color: #4a235a;       /* morado oscuro */
+    text-align: center;   /* centrado */
+}
+
+/* ===== Filas alternas ===== */
+tbody tr:nth-child(even) {
+    background-color: #fce4f0; /* rosa muy suave */
+}
+
+tbody tr:nth-child(odd) {
+    background-color: #f5e6f7; /* morado muy suave */
+}
+
+/* ===== Hover ===== */
+tbody tr:hover {
+    background: linear-gradient(90deg, #ffe3f1, #e6ccf3); /* degradado suave */
+    transform: scale(1.02);
+    transition: 0.2s;
+}
+
+/* ===== Bordes de filas ===== */
+tr {
+    border-bottom: 1px solid #f3c6e0; 
+}
+
+/* ===== Celdas de importe total destacadas ===== */
+td:last-child {
+    color: #d63384;          /* rosa fuerte */
+    font-size: 1.1em;
+    font-weight: 900;
+}
+
+/* ===== Estilo responsivo ===== */
+@media (max-width: 768px) {
+    table, th, td {
+        font-size: 0.9em;
+    }
+}
